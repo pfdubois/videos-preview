@@ -55,7 +55,8 @@ footer{text-align:center;font-size:.8rem;color:#555;padding:.5rem 0 1.5rem}
 .preview-banner{background:#fff3cd;border-bottom:2px solid #c99a00;color:#1d1d1d;text-align:center;padding:.5rem 1rem;font-family:Arial,Helvetica,sans-serif;font-size:.9rem;line-height:1.4}
 .preview-banner a{color:#0b4f8a}
 .back{margin:.1rem 0 .4rem;font-family:Arial,Helvetica,sans-serif;font-size:.95rem}
-.legend{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.1rem;margin:.5rem 0 0;font-family:Arial,Helvetica,sans-serif;font-size:.95rem}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.1rem;margin:.5rem 0 .8rem;font-family:Arial,Helvetica,sans-serif;font-size:.95rem}
+.legend span{white-space:nowrap}
 .legend .lbl{font-weight:bold;color:#1f3a5a}
 .legend i{display:inline-block;width:.85rem;height:.85rem;border-radius:2px;margin-right:.35rem;vertical-align:-.1rem}
 .vtitles{list-style:none;padding-left:1.4rem;margin:.3rem 0 1.1rem}
@@ -84,4 +85,5 @@ a.level-3:hover{color:#4e1158}
 @media (max-width:600px){
  .vtitles{padding-left:1.1rem}
  .legend{gap:.35rem .9rem}
+ .legend .lbl{flex:0 0 100%}
 }
